@@ -26,6 +26,8 @@ Source inspection also identified an unexpected obfuscated code execution mechan
 
 The original notes record several additional access-control failures: reused or weak credentials, an SSH private key readable by another user, an overly permissive PAM rule and administrative privileges granted to a later account. The notes report discovery of another password in a backup file, although the surrounding discovery steps are not fully explained in the text.
 
+![Original administrative privilege review](assets/Smol/sudo-review.png)
+
 The final retained terminal screenshot confirms root-level access. This establishes the outcome of the exercise without claiming that every intermediate step has been independently re-tested.
 
 ## 3. The Defender's View (Remediation)
