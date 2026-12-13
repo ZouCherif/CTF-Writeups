@@ -43,4 +43,4 @@ These reports are retained for specific technical skills, not presented as compl
 
 ## Reading the evidence
 
-Flag recovery refers to evidence in the original notes or captures, not necessarily independently verified platform submission. Reconstructed reports identify missing intermediate observations rather than inventing them. Defensive recommendations are distinguished from tested remediation. Publication must respect training platform rules; do not use these materials outside authorized environments.
+Flag recovery refers to evidence in the original notes or captures, not necessarily independently verified platform submission. Newly prepared flag excerpts retain a short visible prefix while concealing the remaining answer. Original evidence is preserved separately. Reconstructed reports identify missing intermediate observations rather than inventing them. Defensive recommendations are distinguished from tested remediation. Publication must respect training platform rules; do not use these materials outside authorized environments.
