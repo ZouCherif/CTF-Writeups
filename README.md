@@ -1,6 +1,6 @@
 # CTF Write-ups
 
-Technical case studies documenting my hands-on cybersecurity practice in authorized TryHackMe training environments.
+Technical case studies documenting my hands-on cybersecurity practice in authorized TryHackMe and retired Hack The Box training environments.
 
 The collection focuses on evidence-based vulnerability analysis, understanding security failures and connecting offensive observations with defensive controls.
 
@@ -27,6 +27,12 @@ The collection focuses on evidence-based vulnerability analysis, understanding s
 The four shorter case studies (Smol, Ghizer, Neighbour and Source) were reconstructed from original training notes and reviewed outcome screenshots. They focus on findings and defensive analysis; selected original screenshots are now included; challenge secrets are not reproduced.
 
 
+## Hack The Box — retired machines
+
+| Challenge | Main areas |
+| --- | --- |
+| [Cap](Cap.md) | PCAP analysis, web access control, Linux capabilities |
+
 ## Selected partial investigations
 
 | Case study | Skills demonstrated | Status |
@@ -34,6 +40,7 @@ The four shorter case studies (Smol, Ghizer, Neighbour and Source) were reconstr
 | [Dunkle Materie](Dunkle_Materie.md) | ProcDOT, Wireshark, endpoint/network correlation | Partial; no final flag verified |
 | [Dogcat](Dogcat.md) | Web security, Linux privileges, container isolation | Partial; first three flags verified |
 | [Internal](Internal.md) | Internal service discovery, Jenkins, CI trust boundaries | Partial; flags not verified |
+| [Kobold (HTB)](Kobold.md) | MCP interface security, service discovery | Partial; user flag verified |
 
 ## Reading the reports
 
