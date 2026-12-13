@@ -49,6 +49,10 @@ The final screenshot shows a plaintext note containing purported host-root crede
 
 The original notes and selected screenshots are the basis of this case study. Passwords, secrets, and encoded payloads are not published.
 
+### Evidence interpretation
+
+The evidence distinguishes the web-service identity from the Jenkins identity. The administrative interface and the service-account output establish different trust boundaries, not equivalent host privileges. The plaintext note is evidence of poor secret management, but its contents were not validated against the final objective. A defensive review should correlate application and CI authentication records, administrative configuration changes and service-process ownership. No flag recovery or root access is inferred. [Reference: MITRE ATT&CK — Valid Accounts](https://attack.mitre.org/techniques/T1078/).
+
 ## 6. The Defender's View (Remediation)
 
 - Isolate CI administration interfaces from application workloads and enforce independent access controls.

@@ -38,6 +38,10 @@ The exact intermediate request used to obtain the database is not fully describe
 
 **The challenge flag was recovered and visually verified.** The full screenshot contains account records and the flag. Only the schema excerpt is included in the public report. Submission to the platform was not independently checked.
 
+### Evidence interpretation
+
+The system-file response establishes unintended filesystem access; the SQLite schema establishes the types of data held in the exposed artifact. The recovered flag confirms the challenge outcome in the private evidence, but the precise intermediate database-export request was not retained. These distinctions matter in a professional report: disclosure of application code, exposure of secrets and access to account records should be evaluated as separate impacts. A defensive retest should verify constrained file selection and server-side authorization of exports. [Reference: OWASP Path Traversal Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Path_Traversal_Prevention_Cheat_Sheet.html).
+
 ## 5. The Defender's View (Remediation)
 
 | Finding | Recommended measure |

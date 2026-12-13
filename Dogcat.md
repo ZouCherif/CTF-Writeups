@@ -45,6 +45,10 @@ The final captures show investigation of a backup script referencing a host-like
 
 The report includes selected original screenshots without reproducing flag values. The machine was not rerun and platform submission was not independently checked.
 
+### Evidence interpretation
+
+The first two artifacts demonstrate application-layer exposure, whereas the third is associated with a privileged context inside the container. The filesystem evidence includes a container marker: this is why the third flag must not be interpreted as proof of host compromise. The remaining objective would require separate evidence of host identity, namespace context and access to a host-owned artifact. Defensive validation should review the application's file access boundaries, container user configuration and host/container filesystem separation. [Reference: Docker Engine security](https://docs.docker.com/engine/security/).
+
 ## 6. The Defender's View (Remediation)
 
 - Map gallery selections to approved resources; never evaluate user-controlled paths or log content as code.

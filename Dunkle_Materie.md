@@ -59,6 +59,10 @@ A wallpaper change can be relevant in ransomware triage, but the screenshot alon
 
 Potential defensive monitoring includes unusual process locations, look-alike process names, process-linked outbound traffic and unexpected desktop configuration changes. These are investigative recommendations, not implemented detection rules.
 
+### Evidence interpretation
+
+This case uses forensic observations rather than flag recovery as its primary evidence. The two process identifiers should remain separate until parent-child relationships, timestamps and executable hashes establish a connection. A network edge in ProcDOT identifies a relationship worth investigating, but is not sufficient to prove a successful command-and-control session. Likewise, a wallpaper registry observation is not proof of encryption. A defensible investigation distinguishes process execution, file changes, registry changes and network outcomes, preserving the original event sources for correlation. [Reference: Microsoft Process Monitor](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon).
+
 ## 7. Conclusion & Limitations
 
 This partial case demonstrates ProcDOT graph interpretation, Wireshark packet review and correlation of endpoint and network evidence. The original full artifacts, final answers and completion flag are unavailable in the retained notes. Findings are deliberately separated from hypotheses.

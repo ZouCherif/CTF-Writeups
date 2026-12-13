@@ -20,6 +20,10 @@ The original browser capture confirms that the administrative profile was displa
 
 A retained screenshot confirms that the administrative profile was displayed. The exercise demonstrates broken object-level authorization, rather than a failure to guess the administrator's password.
 
+### Evidence interpretation
+
+The guest and administrative profile screenshots establish a discrepancy between the authenticated identity and the content returned by the application. This is the meaningful security finding, even though the complete flag value cannot be verified from the truncated original. A correct authorization test checks access to the same protected object from different authenticated identities and verifies that the response contains no unauthorized information. [Reference: OWASP Insecure Direct Object Reference](https://community.owasp.org/attacks/insecure_direct_object_reference).
+
 ## 3. The Defender's View (Remediation)
 
 | Finding | Recommended control |

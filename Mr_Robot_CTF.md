@@ -54,6 +54,10 @@ A separate screenshot confirms the third key was read from the root directory.
 
 **Result: all three key values were recovered in the original exercise.** This does not independently verify their submission to TryHackMe. Exact values and passwords remain in the private notes. Selected original screenshots are included above.
 
+### Interpreting the three objectives
+
+The first key was observed in a browser resource, the second in a terminal context belonging to an ordinary user, and the third in a root context. These are three distinct evidence types: web resource exposure, local account access and administrative access. The original editor and service-identity screenshots establish intermediate observations, but do not independently record every transition between them. A defensive review should verify public resource access, application administration permissions, credential storage and the inventory of privileged programs independently. [Reference: OWASP Broken Access Control](https://community.owasp.org/Broken_Access_Control).
+
 ## 6. The Defender's View (Remediation)
 
 | Finding | Recommended measure |

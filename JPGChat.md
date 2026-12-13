@@ -49,6 +49,10 @@ The final screenshot shows the root flag being read.
 
 Both flag values were visually verified in the original private captures. Exact values are omitted here, and platform submission is not independently verified.
 
+### Interpreting the two objectives
+
+The source capture identifies an unsafe boundary between user data and operating-system command interpretation. The user artifact confirms that this was more than a theoretical source-code issue. The root artifact demonstrates a separate failure of the local privilege boundary. These two observations justify separate remediation checks: handling report content strictly as data, and ensuring privileged Python execution cannot depend on user-controlled modules or configuration. [Reference: OWASP OS Command Injection Defense](https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html).
+
 ## 6. The Defender's View (Remediation)
 
 - Write reports with Python file operations rather than constructing shell commands.

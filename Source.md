@@ -14,6 +14,10 @@ Service enumeration identified Webmin version 1.890, an administration interface
 
 The exercise resulted in privileged access. A retained terminal screenshot shows a root session, confirming the final outcome in the authorized lab. The case demonstrates why administrative interfaces require particularly strict patching and exposure controls.
 
+### Interpreting the two objectives
+
+The service inventory identifies the product and version observed in the lab. The terminal screenshots show that both the user and administrator artifacts were accessible from an already privileged context. They do not establish two separate privilege escalations or a remediation retest. A defensive assessment should verify the authenticity and patch status of installed packages, restrict access to management interfaces and monitor the privileges of their service processes. The version alone is not proof of vulnerability on every installation. [Reference: MITRE ATT&CK — File Metadata](https://attack.mitre.org/datacomponents/DC0059).
+
 ## 3. The Defender's View (Remediation)
 
 | Finding | Recommended control |

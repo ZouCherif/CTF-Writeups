@@ -20,6 +20,10 @@ The original decoding screenshot shows the returned value resolving to the chall
 
 **Result: the flag was recovered and the visible task completion indicator was verified.** The original payload and encoded flag are omitted from this public report.
 
+### Evidence interpretation
+
+The browser callback and the completed-task indicator answer two different questions: whether the application exposed a browser trust boundary and whether the training objective was reached. Base64 decoding only establishes the contents of the returned artifact; it does not imply encryption was broken. A remediation test should verify contextual encoding of untrusted feedback and isolation of staff-side review browsers from sensitive resources. [Reference: OWASP Cross Site Scripting Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html).
+
 ## 4. The Defender's View (Remediation)
 
 - Treat all submitted feedback as untrusted text; use contextual output encoding and avoid inserting raw HTML.
