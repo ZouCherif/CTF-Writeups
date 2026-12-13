@@ -32,6 +32,8 @@ The four shorter case studies (Smol, Ghizer, Neighbour and Source) were reconstr
 | Case study | Skills demonstrated | Status |
 | --- | --- | --- |
 | [Dunkle Materie](Dunkle_Materie.md) | ProcDOT, Wireshark, endpoint/network correlation | Partial; no final flag verified |
+| [Dogcat](Dogcat.md) | Web security, Linux privileges, container isolation | Partial; first three flags verified |
+| [Internal](Internal.md) | Internal service discovery, Jenkins, CI trust boundaries | Partial; flags not verified |
 
 ## Reading the reports
 
