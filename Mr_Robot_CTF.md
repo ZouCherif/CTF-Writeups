@@ -22,7 +22,11 @@ The retained evidence shows account enumeration through different password-recov
 
 ![Authenticated WordPress dashboard](assets/Mr-Robot/dashboard.png)
 
-The evidence also shows access to the plugin editor and a later terminal session under the `daemon` service identity. These observations demonstrate the impact of administrative access to an application whose code can be edited. The original notes do not fully document every step of the transition.
+The evidence also shows access to the plugin editor and a later terminal session under the `daemon` service identity. These observations demonstrate the impact of administrative access to an application whose code can be edited. The two captures show the actual application interface and the resulting service identity, but the original notes do not fully document every step of the transition.
+
+![Original WordPress plugin editor](assets/Mr-Robot/plugin-editor.png)
+
+![Original session identifying the service account](assets/Mr-Robot/service-session.png)
 
 ## 4. Local access & Privilege Escalation
 
@@ -39,8 +43,12 @@ A separate screenshot confirms the third key was read from the root directory.
 | Objective | Evidence reviewed |
 | --- | --- |
 | Key 1 | Original screenshot 4: key file contents |
-| Key 2 | Original screenshot 13: authenticated robot session and key file contents |
-| Key 3 | Original screenshot 15: root session and key file contents |
+| Key 2 | [Original screenshot 13: authenticated robot session, key masked](assets/Mr-Robot/key2-evidence.png) |
+| Key 3 | [Original screenshot 15: root session, key masked](assets/Mr-Robot/key3-evidence.png) |
+
+![Second key file read; value masked](assets/Mr-Robot/key2-evidence.png)
+
+![Third key file read; value masked](assets/Mr-Robot/key3-evidence.png)
 
 **Result: all three key values were recovered in the original exercise.** This does not independently verify their submission to TryHackMe. Exact values and passwords remain in the private notes. Selected original screenshots are included above.
 

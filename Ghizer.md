@@ -39,4 +39,13 @@ Recommended detection opportunities include connections to unexpected management
 
 ## 4. Results & Evidence
 
+| Objective | Original evidence | Result |
+| --- | --- | --- |
+| User flag | [Terminal capture](assets/Ghizer/user-evidence.png) | Recovered |
+| Root flag | [Terminal capture](assets/Ghizer/root-evidence.png) | Recovered |
+
+![User flag read; value masked](assets/Ghizer/user-evidence.png)
+
+![Root flag read; value masked](assets/Ghizer/root-evidence.png)
+
 Based on original scan output, written notes and reviewed captures. Both user and root flag values were verified (original screenshots 4 and 6). Selected original screenshots are included; exact flag values and credentials remain private. Submission was not independently verified. The lab has not been rerun.

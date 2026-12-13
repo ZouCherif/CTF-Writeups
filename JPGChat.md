@@ -18,6 +18,10 @@ The reviewed Python source shows the reporting function accepting user-controlle
 
 The original terminal capture demonstrates that the report functionality allowed unintended operating-system commands to run. The same capture shows retrieval of the user flag from the lab user's home directory.
 
+A second original capture establishes the session under the `wes` account, rather than relying solely on the output of the vulnerable application.
+
+![Original session under the lab user identity](assets/JPGChat/user-session.png)
+
 This confirms that the problem was exploitable within the exercise rather than merely a theoretical code-review finding.
 
 ## 4. Privilege Escalation — Python Import Trust Boundary
@@ -32,12 +36,14 @@ The preserved evidence shows that the import environment was not an appropriate 
 
 The final screenshot shows the root flag being read.
 
+![Original root flag file read; value masked](assets/JPGChat/root-evidence.png)
+
 ## 5. Results & Evidence
 
 | Objective | Result |
 | --- | --- |
 | User flag | Recovered; visible in original screenshot 1 |
-| Root flag | Recovered; visible in original screenshot 7 |
+| Root flag | Recovered; [original screenshot 7, value masked](assets/JPGChat/root-evidence.png) |
 
 Both flag values were visually verified in the original private captures. Exact values are omitted here, and platform submission is not independently verified.
 

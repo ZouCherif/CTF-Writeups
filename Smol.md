@@ -26,6 +26,12 @@ Source inspection also identified an unexpected obfuscated code execution mechan
 
 The original notes record several additional access-control failures: reused or weak credentials, an SSH private key readable by another user, an overly permissive PAM rule and administrative privileges granted to a later account. The notes report discovery of another password in a backup file, although the surrounding discovery steps are not fully explained in the text.
 
+The permission listing in the original evidence shows that the private SSH key was readable by identities other than its owner. The listing is reproduced without the key material. A separate terminal capture confirms the subsequent user session.
+
+![SSH file ownership and permissions](assets/Smol/ssh-permissions.png)
+
+![Subsequent user identity](assets/Smol/second-user-session.png)
+
 ![Original administrative privilege review](assets/Smol/sudo-review.png)
 
 The final retained terminal screenshot confirms root-level access. This establishes the outcome of the exercise without claiming that every intermediate step has been independently re-tested.
@@ -44,5 +50,14 @@ The final retained terminal screenshot confirms root-level access. This establis
 Useful monitoring opportunities include unusual plugin-file access, unexpected changes to PHP files, web service child processes, account transitions and privileged authentication events. These are recommendations, not detections tested during this exercise.
 
 ## 4. Results & Evidence
+
+| Objective | Original evidence | Result |
+| --- | --- | --- |
+| User flag | [Terminal capture, value masked](assets/Smol/user-evidence.png) | Recovered |
+| Root flag | [Terminal capture, value masked](assets/Smol/root-evidence.png) | Recovered |
+
+![User flag file read; value masked](assets/Smol/user-evidence.png)
+
+![Root flag file read; value masked](assets/Smol/root-evidence.png)
 
 Reconstructed from original written notes and reviewed captures. The user flag (original screenshot 24) and root flag (38) were both visually verified. Selected original screenshots are included; flag values, passwords and private keys remain private. Submission to TryHackMe was not independently checked. The lab was not rerun for this case study.
