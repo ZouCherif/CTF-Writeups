@@ -16,7 +16,7 @@ After authenticating as a guest, the original notes describe an account identifi
 
 The original browser capture confirms that the administrative profile was displayed, including a flag field. The excerpt below masks the truncated value.
 
-![Administrative profile returned to the low-privilege session; flag masked](assets/Neighbour/admin-evidence.png)
+![Administrative profile returned to the low-privilege session; flag body masked](assets/Neighbour/admin-evidence.png)
 
 A retained screenshot confirms that the administrative profile was displayed. The exercise demonstrates broken object-level authorization, rather than a failure to guess the administrator's password.
 

@@ -14,7 +14,9 @@ The retained network capture records a request originating from a headless Chrom
 
 ## 3. Result Validation
 
-The original decoding screenshot shows the returned value resolving to the challenge flag. Base64 is an encoding, not encryption; decoding the value verified that the observed browser callback carried the expected challenge artifact. The encoded and decoded values remain in the private evidence. The retained TryHackMe task screenshot additionally shows the task marked complete.
+The original decoding screenshot shows the returned value resolving to the challenge flag. Base64 is an encoding, not encryption; decoding the value verified that the observed browser callback carried the expected challenge artifact. The complete encoded and decoded values remain in the private evidence. The cropped decoding result below retains only the format prefix.
+
+![Original Base64 decoding result; flag body masked](assets/Sticker-Shop/decoded-evidence.png) The retained TryHackMe task screenshot additionally shows the task marked complete.
 
 ![Original challenge task with completion indicator](assets/Sticker-Shop/challenge-completed.png)
 

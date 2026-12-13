@@ -28,7 +28,7 @@ The original sudo policy allowed the web service identity to run a general-purpo
 
 A subsequent screenshot confirms root identity, while the filesystem listing includes a container marker. The third flag was retrieved from the root directory. Root inside a container must not be equated with root on the host.
 
-![Third flag file read inside the container; value masked](assets/Dogcat/flag3-evidence.png)
+![Third flag file read inside the container; value partially masked](assets/Dogcat/flag3-evidence.png)
 
 The final captures show investigation of a backup script referencing a host-like directory structure and modification of that script during the lab. They do not establish that the modified script ran outside the container, that a host session was obtained, or that the fourth flag was retrieved.
 
@@ -38,12 +38,16 @@ The final captures show investigation of a backup script referencing a host-like
 
 | Objective | Retained evidence |
 | --- | --- |
-| Flag 1 | Original screenshot 11, flag value visible |
-| Flag 2 | Original screenshot 13, flag value visible |
-| Flag 3 | [Original screenshot 20, value masked](assets/Dogcat/flag3-evidence.png) |
+| Flag 1 | [Original screenshot 11, format prefix visible](assets/Dogcat/flag1-evidence.png) |
+| Flag 2 | [Original screenshot 13, format prefix visible](assets/Dogcat/flag2-evidence.png) |
+| Flag 3 | [Original screenshot 20, value partially masked](assets/Dogcat/flag3-evidence.png) |
 | Flag 4 / host compromise | Not verified |
 
-The report includes selected original screenshots without reproducing flag values. The machine was not rerun and platform submission was not independently checked.
+![First flag response; cropped original, format prefix only](assets/Dogcat/flag1-evidence.png)
+
+![Second flag response; cropped original, format prefix only](assets/Dogcat/flag2-evidence.png)
+
+The report includes selected original screenshots with only the non-submittable flag-format prefix retained. The machine was not rerun and platform submission was not independently checked.
 
 ### Evidence interpretation
 

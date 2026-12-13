@@ -36,16 +36,16 @@ The preserved evidence shows that the import environment was not an appropriate 
 
 The final screenshot shows the root flag being read.
 
-![Original root flag file read; value masked](assets/JPGChat/root-evidence.png)
+![Original root flag file read; value partially masked](assets/JPGChat/root-evidence.png)
 
 ## 5. Results & Evidence
 
 | Objective | Result |
 | --- | --- |
-| User flag | Recovered; [original screenshot 1, sensitive content masked](assets/JPGChat/user-evidence.png) |
-| Root flag | Recovered; [original screenshot 7, value masked](assets/JPGChat/root-evidence.png) |
+| User flag | Recovered; [original screenshot 1, sensitive content and flag body masked](assets/JPGChat/user-evidence.png) |
+| Root flag | Recovered; [original screenshot 7, value partially masked](assets/JPGChat/root-evidence.png) |
 
-![Original user flag response; command delimiters and flag value masked](assets/JPGChat/user-evidence.png)
+![Original user flag response; command delimiters and flag value partially masked](assets/JPGChat/user-evidence.png)
 
 Both flag values were visually verified in the original private captures. Exact values are omitted here, and platform submission is not independently verified.
 

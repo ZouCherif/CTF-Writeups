@@ -42,15 +42,15 @@ A separate screenshot confirms the third key was read from the root directory.
 
 | Objective | Evidence reviewed |
 | --- | --- |
-| Key 1 | [Original screenshot 4: key file, value masked](assets/Mr-Robot/key1-evidence.png) |
-| Key 2 | [Original screenshot 13: authenticated robot session, key masked](assets/Mr-Robot/key2-evidence.png) |
-| Key 3 | [Original screenshot 15: root session, key masked](assets/Mr-Robot/key3-evidence.png) |
+| Key 1 | [Original screenshot 4: key file, value partially masked](assets/Mr-Robot/key1-evidence.png) |
+| Key 2 | [Original screenshot 13: authenticated robot session, key partially masked](assets/Mr-Robot/key2-evidence.png) |
+| Key 3 | [Original screenshot 15: root session, key partially masked](assets/Mr-Robot/key3-evidence.png) |
 
-![First key file in the browser; value masked](assets/Mr-Robot/key1-evidence.png)
+![First key file in the browser; value partially masked](assets/Mr-Robot/key1-evidence.png)
 
-![Second key file read; value masked](assets/Mr-Robot/key2-evidence.png)
+![Second key file read; value partially masked](assets/Mr-Robot/key2-evidence.png)
 
-![Third key file read; value masked](assets/Mr-Robot/key3-evidence.png)
+![Third key file read; value partially masked](assets/Mr-Robot/key3-evidence.png)
 
 **Result: all three key values were recovered in the original exercise.** This does not independently verify their submission to TryHackMe. Exact values and passwords remain in the private notes. Selected original screenshots are included above.
 

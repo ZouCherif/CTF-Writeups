@@ -34,9 +34,11 @@ The exact intermediate request used to obtain the database is not fully describe
 | --- | --- |
 | Local file disclosure | Original screenshot 3 |
 | Application source and embedded administrative secret | Original screenshot 4 |
-| SQLite database and challenge flag | Original screenshot 5 |
+| SQLite database and challenge flag | [Original screenshot 5, flag excerpt](assets/Valenfind/flag-evidence.png) |
 
-**The challenge flag was recovered and visually verified.** The full screenshot contains account records and the flag. Only the schema excerpt is included in the public report. Submission to the platform was not independently checked.
+**The challenge flag was recovered and visually verified.** The full screenshot contains account records and the flag. The public report includes only the schema and the separately cropped flag excerpt, with the flag body and account records excluded.
+
+![Original flag excerpt from the database artifact; format prefix visible](assets/Valenfind/flag-evidence.png) Submission to the platform was not independently checked.
 
 ### Evidence interpretation
 
