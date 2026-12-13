@@ -123,7 +123,16 @@ This vulnerability allowed for complete system compromise and the retrieval of t
 
 ![text](./assets/Jacob_the_bos/7.png)
 
-## 5. The Defender's View (Remediation)
+## 5. Results & Evidence
+
+| Objective | Original evidence | Result |
+| --- | --- | --- |
+| User flag | [Original session and user flag](./assets/Jacob_the_bos/2.png) | Recovered |
+| Root flag | [Root session and root flag](./assets/Jacob_the_bos/7.png) | Recovered |
+
+Both flag values are visible in the original terminal captures. Submission to the platform was not independently checked.
+
+## 6. The Defender's View (Remediation)
 
 To secure this environment and mitigate the identified attack paths, the following remediation strategies must be implemented:
 

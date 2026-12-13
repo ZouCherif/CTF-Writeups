@@ -338,9 +338,15 @@ _**evil-winrm** -i 10.128.169.188 -u Administrator `-H` <THE_NTLM_HASH>_
 
 ![Text Alt](./assets/attacktive-directory/9.png)
 
-## 8. Flag Submission Panel
+## 8. Results & Evidence
 
-### Submit the flags for each user account. They can be located on each user's desktop.
+All three expected flag values are visible in the original desktop file captures. This confirms recovery of the artifacts, rather than independently verifying submission to the platform.
+
+| Account | Evidence | Result |
+| --- | --- | --- |
+| svc-admin | [Original capture](./assets/attacktive-directory/10.png) | Recovered |
+| backup | [Original capture](./assets/attacktive-directory/11.png) | Recovered |
+| Administrator | [Original capture](./assets/attacktive-directory/12.png) | Recovered |
 
 #### svc-admin
 
@@ -353,3 +359,13 @@ _**evil-winrm** -i 10.128.169.188 -u Administrator `-H` <THE_NTLM_HASH>_
 #### Administrator
 
 ![Text Alt](./assets/attacktive-directory/12.png)
+
+## 9. The Defender's View (Remediation)
+
+- Enforce Kerberos preauthentication on accounts unless an exception is specifically justified.
+- Protect backup credentials and restrict access to shared files.
+- Audit directory replication permissions, limiting them to authorized identities.
+- Monitor abnormal Kerberos authentication and directory replication activity.
+- Restrict remote administration and review privileged account usage.
+
+These are proposed measures, not a remediation retest of the challenge.

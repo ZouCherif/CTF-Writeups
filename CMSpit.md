@@ -49,11 +49,11 @@ Directory traversal through the established session allowed the retrieval of the
 
 ### Database Enumeration
 
-Further exploration of the local environment identified a user named `stux`. Enumerating the database files revealed a hidden `.dbshell` configuration file in their home directory.
+Further exploration of the local environment identified a user named `stux`. Enumerating the database files revealed a hidden `.dbshell` command-history file in their home directory.
 
 ![Alt Text](./assets/CMSpit/13.png)
 
-This file contained hardcoded credentials and a database flag.
+The shell history retained plaintext credential material and a database flag, illustrating the risk of leaving sensitive commands in history files.
 
 ![Alt Text](./assets/CMSpit/14.png)
 
@@ -63,17 +63,28 @@ Using the recovered password, an interactive shell session was established as th
 
 ## 5. Privilege Escalation (PrivEsc)
 
-### Sudo Misconfiguration & Command Injection
+### Sudo Misconfiguration & Privileged File Handling
 
 A review of local permissions (`sudo -l`) revealed a critical misconfiguration: the `stux` user was permitted to execute the `exiftool` binary with root privileges without requiring a password.
 
 ![Alt Text](./assets/CMSpit/16.png)
 
-The installed version of `exiftool` was vulnerable to **CVE-2021-22204** (Command Injection). By utilizing the `djvumake` utility, a malicious proof-of-concept (PoC) file was crafted. When processed by `exiftool` via `sudo`, it executed the embedded payload with root privileges, successfully copying and reading the `root.txt` flag.
+The retained screenshot documents privileged ExifTool file handling followed by successful reading of the relocated root flag. This establishes access to a protected file through the excessive sudo permission. The screenshot does not establish execution of a CVE-2021-22204 payload or a root shell, so those outcomes are not claimed.
 
 ![Alt Text](./assets/CMSpit/17.png)
 
-## 6. The Defender's View (Remediation)
+## 6. Results & Evidence
+
+| Objective | Original evidence | Result |
+| --- | --- | --- |
+| Web flag | [Web application flag](./assets/CMSpit/7.png) | Recovered |
+| Database flag | [Database shell history](./assets/CMSpit/14.png) | Recovered |
+| User flag | [User session](./assets/CMSpit/15.png) | Recovered |
+| Root flag | [Privileged file handling and flag](./assets/CMSpit/17.png) | Recovered |
+
+The four flag values appear in the original captures. This documents access to the intended artifacts, not independent verification of platform submission.
+
+## 7. The Defender's View (Remediation)
 
 To secure this environment and mitigate the identified attack paths, the following remediations must be applied:
 
@@ -83,4 +94,4 @@ To secure this environment and mitigate the identified attack paths, the followi
 
 3. **Principle of Least Privilege (Sudo)**: Revoke the `NOPASSWD` sudo execution rights for the `exiftool` binary. Sudo privileges should only be granted for specific, required operational scripts, not interactive or parse-heavy binaries.
 
-4. **Vulnerability Management**: Update `exiftool` to a patched version to remediate CVE-2021-22204, preventing arbitrary code execution via crafted files.
+4. **Vulnerability Management**: Maintain ExifTool on a supported, patched release and restrict its privileged file operations. A software update alone does not remove the excessive sudo authorization.

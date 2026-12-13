@@ -675,7 +675,26 @@ NT AUTHORITY\SYSTEM
 
 ---
 
-## 8. Conclusion
+## 8. Results & Evidence
+
+| Objective | Original evidence | Result |
+| --- | --- | --- |
+| User flag | [RDP session and user flag](./assets/retro/11.png) | Recovered |
+| Root flag | [Administrator desktop and root flag](./assets/retro/26.png) | Recovered |
+| Privilege escalation | Elevated Windows command prompt documented in Section 6 | SYSTEM access |
+
+Both flag values are visible in the original screenshots. The report documents the successful outcome and the earlier unsuccessful investigation separately; submission to the platform was not independently checked during this documentation review.
+
+## 9. The Defender's View (Remediation)
+
+- Restrict WordPress administrative roles and disable unnecessary dashboard file editing.
+- Require unique credentials and restrict RDP to authorized administration networks.
+- Apply supported Windows security updates, including fixes relevant to the vulnerabilities investigated in this lab.
+- Monitor unusual child processes from web services and unexpected elevated process creation.
+
+These are recommended controls; the original lab did not include a remediation retest.
+
+## 10. Conclusion
 
 The Retro room demonstrates an attack chain involving both web application compromise and Windows local privilege escalation.
 
