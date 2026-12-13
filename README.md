@@ -44,14 +44,3 @@ These reports are retained for specific technical skills, not presented as compl
 ## Reading the evidence
 
 Flag recovery refers to evidence in the original notes or captures, not necessarily independently verified platform submission. Reconstructed reports identify missing intermediate observations rather than inventing them. Defensive recommendations are distinguished from tested remediation. Publication must respect training platform rules; do not use these materials outside authorized environments.
-
-## Engineering projects
-
-- [SOC Engineering Lab](https://github.com/ZouCherif/SOC-Engineering-Lab) — enterprise security monitoring and detection engineering (ongoing).
-- [Active Directory Security Lab](https://github.com/ZouCherif/Active-Directory-security-Lab) — assessment and hardening in a personal lab.
-- [SOC Threat Detection Lab](https://github.com/ZouCherif/SOC-Threat-Detection-Lab) — custom detection and containment.
-- [QuizArena](https://github.com/ZouCherif/QuizArena) — software engineering and automated tests.
-
-Master's student in Information and Systems Security, Université de Lorraine, France.
-
-[GitHub profile](https://github.com/ZouCherif) · [TryHackMe](https://tryhackme.com/p/CherifZou)
