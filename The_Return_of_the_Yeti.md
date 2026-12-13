@@ -224,3 +224,7 @@ This challenge demonstrates how an apparently opaque wireless capture can reveal
 - **RDP forensics:** Decrypt compatible RDP/TLS traffic and inspect clipboard data for sensitive information.
 
 The most important lesson is the **chain of evidence**: cracking the Wi-Fi password exposed the attacker's session; that session revealed the RDP private key; and the key made it possible to recover the investigation details and final challenge flag.
+
+## Evidence interpretation and defensive relevance
+
+The final challenge key is an artifact recovered from captured session content. It should be distinguished from the wireless credentials, cryptographic key material and case-number observations elsewhere in the report. The forensic result illustrates the confidentiality implications of retaining authentication material together with traffic captures. A review of a real environment should document capture provenance, acquisition time, cryptographic configuration and artifact integrity before drawing conclusions. Secure storage and restricted access to packet captures and private keys are essential. [Reference: MITRE ATT&CK — File Access](https://attack.mitre.org/datacomponents/DC0055).

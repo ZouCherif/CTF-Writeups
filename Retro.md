@@ -685,6 +685,10 @@ NT AUTHORITY\SYSTEM
 
 Both flag values are visible in the original screenshots. The report documents the successful outcome and the earlier unsuccessful investigation separately; submission to the platform was not independently checked during this documentation review.
 
+### Interpreting the Windows evidence
+
+The RDP capture establishes interactive access and recovery of the user artifact. The elevated command prompt and administrator desktop provide independent evidence of a higher privilege context and the final objective. The earlier certificate-dialog investigation is a hypothesis that did not establish the final result; it is retained because distinguishing unsuccessful tests from successful findings is important in an assessment. Defensive validation should review account policy, remote desktop exposure, patch state and privileged process creation. [Reference: MITRE ATT&CK — Valid Accounts](https://attack.mitre.org/techniques/T1078/).
+
 ## 9. The Defender's View (Remediation)
 
 - Restrict WordPress administrative roles and disable unnecessary dashboard file editing.

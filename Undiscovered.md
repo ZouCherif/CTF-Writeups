@@ -583,6 +583,10 @@ This is **not** the plaintext root password. We have retrieved the hash; crackin
 
 ---
 
+### Interpreting the final objectives
+
+The user artifact and the root password hash are distinct objectives. A password hash is not a plaintext password; reading it establishes exposure of protected credential material, not proof that the original password was recovered. The report's observations concern filesystem ownership, network-file-sharing authorization and local privilege separation. A defensive review should audit NFS export policy, identities and file capabilities separately, and verify that protected credential stores cannot be read by unauthorized accounts. [Reference: MITRE ATT&CK — File Metadata](https://attack.mitre.org/datacomponents/DC0059).
+
 ## 9. The Defender's View (Remediation)
 
 The machine's compromise relied on several weaknesses that combined into a complete attack chain:

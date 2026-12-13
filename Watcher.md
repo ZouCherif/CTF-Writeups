@@ -609,3 +609,6 @@ FLAG{who_watches_the_watchers}
 - **Python import paths are a trust boundary:** A writable local module made it possible to execute code as a more privileged user before a command whitelist was evaluated.
 - **Private keys must be protected:** A readable backup of an SSH private key was enough to authenticate directly as `root`.
 
+## Evidence interpretation and defensive relevance
+
+The seven recorded artifacts represent different trust boundaries in the lab: application resources, file-transfer storage, service identities, ordinary user accounts and the administrative account. A recovered flag is evidence of access to an artifact at that boundary, not by itself proof of a particular remediation or of every intermediate action. For defensive validation, review server-side resource authorization, writable application and scheduled-task files, privileged script ownership and private-key storage. [Reference: OWASP Broken Access Control](https://community.owasp.org/Broken_Access_Control).

@@ -132,6 +132,10 @@ This vulnerability allowed for complete system compromise and the retrieval of t
 
 Both flag values are visible in the original terminal captures. Submission to the platform was not independently checked.
 
+### Interpreting the two objectives
+
+The user and root evidence establishes that two different privilege levels were reached. The presence of an application server and its management interfaces is not itself a vulnerability: the relevant question is whether administrative operations are appropriately authenticated and isolated. The final terminal evidence establishes the impact in this lab, not a finding about every JBoss deployment. Review management-interface access, the service account's privileges and the inventory of privileged executables as separate controls. [Reference: MITRE ATT&CK — File Metadata](https://attack.mitre.org/datacomponents/DC0059).
+
 ## 6. The Defender's View (Remediation)
 
 To secure this environment and mitigate the identified attack paths, the following remediation strategies must be implemented:

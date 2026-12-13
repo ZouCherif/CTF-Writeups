@@ -360,6 +360,10 @@ All three expected flag values are visible in the original desktop file captures
 
 ![Text Alt](./assets/attacktive-directory/12.png)
 
+### Interpreting the three account objectives
+
+The retained desktop captures demonstrate access to artifacts associated with three distinct domain identities. The security significance is the loss of separation between account roles, not merely the number of flags recovered. Review authentication policy, storage of backup credentials, directory replication rights and administrative logons independently. Authentication evidence and desktop-file evidence answer different questions; neither establishes that a subsequent hardening change was tested. [Reference: MITRE ATT&CK — Valid Accounts](https://attack.mitre.org/techniques/T1078/).
+
 ## 9. The Defender's View (Remediation)
 
 - Enforce Kerberos preauthentication on accounts unless an exception is specifically justified.

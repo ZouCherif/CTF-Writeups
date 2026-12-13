@@ -92,6 +92,10 @@ The retained screenshot documents privileged ExifTool file handling followed by 
 
 The four flag values appear in the original captures. This documents access to the intended artifacts, not independent verification of platform submission.
 
+### Interpreting the four objectives
+
+The web and database artifacts demonstrate two distinct application-layer exposures. The user capture confirms an authenticated local context, while the final ExifTool screenshot establishes access to a protected file through excessive privileged file handling. The last observation must not be interpreted as proof of arbitrary root execution. A remediation review should separately verify database access, shell-history confidentiality and least-privilege restrictions on administrative utilities. [Reference: OWASP Broken Access Control](https://community.owasp.org/Broken_Access_Control).
+
 ## 7. The Defender's View (Remediation)
 
 To secure this environment and mitigate the identified attack paths, the following remediations must be applied:
