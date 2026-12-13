@@ -53,11 +53,15 @@ Useful monitoring opportunities include unusual plugin-file access, unexpected c
 
 | Objective | Original evidence | Result |
 | --- | --- | --- |
-| User flag | [Terminal capture, value masked](assets/Smol/user-evidence.png) | Recovered |
-| Root flag | [Terminal capture, value masked](assets/Smol/root-evidence.png) | Recovered |
+| User flag | [Terminal capture, value partially masked](assets/Smol/user-evidence.png) | Recovered |
+| Root flag | [Terminal capture, value partially masked](assets/Smol/root-evidence.png) | Recovered |
 
-![User flag file read; value masked](assets/Smol/user-evidence.png)
+![User flag file read; value partially masked](assets/Smol/user-evidence.png)
 
-![Root flag file read; value masked](assets/Smol/root-evidence.png)
+![Root flag file read; value partially masked](assets/Smol/root-evidence.png)
 
 Reconstructed from original written notes and reviewed captures. The user flag (original screenshot 24) and root flag (38) were both visually verified. Selected original screenshots are included; flag values, passwords and private keys remain private. Submission to TryHackMe was not independently checked. The lab was not rerun for this case study.
+
+### Evidence interpretation
+
+The flag excerpts show two distinct authorization contexts: a regular user reading a user artifact and a root identity reading a protected administrative artifact. The SSH permission listing documents an independent confidentiality weakness; the original key material is intentionally excluded. The evidence supports reviewing application authentication, secret storage, filesystem permissions and privileged account policy as separate control layers. It does not establish that the proposed controls were implemented or tested. Relevant reference: [MITRE ATT&CK — Valid Accounts](https://attack.mitre.org/techniques/T1078/).

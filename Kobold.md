@@ -34,9 +34,13 @@ The security issue demonstrated in this lab is the exposure of process-launching
 | User flag | [Verified in original screenshot 8](assets/Kobold/user-flag.png) |
 | Root flag / root access | No retained evidence |
 
-![Original user flag in the authorized retired machine](assets/Kobold/user-flag.png)
+![Original user flag excerpt in the authorized retired machine](assets/Kobold/user-flag.png)
 
-The user flag value is visible in the original historical capture. The shell payload and intermediate command encoding are not reproduced. Platform submission was not independently checked.
+The original user flag was verified; the public excerpt retains only its first four characters. The shell payload and intermediate command encoding are not reproduced. Platform submission was not independently checked.
+
+### Evidence interpretation
+
+The terminal capture establishes a session under the lab user identity and successful reading of the user flag file. This is evidence of impact at that privilege level, not proof of administrative or root access. The security lesson is to treat inspector configuration as a privileged interface and independently authorize each operation that can start a local process. A defensive review should correlate configuration-change events with subprocess ownership and outbound network activity. Relevant reference: [OWASP Broken Access Control](https://community.owasp.org/Broken_Access_Control).
 
 ## 5. The Defender's View (Remediation)
 

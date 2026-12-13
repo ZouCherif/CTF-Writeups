@@ -64,7 +64,7 @@ The subsequent local privilege review used the file-capability inventory. The ou
 
 The original capture records a transition from the unprivileged user to a root shell followed by reading the root flag. Unlike a conventional SUID executable, the privilege originates from the interpreter's file capabilities.
 
-![Original capability review, root shell and root flag](assets/Cap/root-flag.png)
+![Root session and partial flag; cropped original capture](assets/Cap/root-flag.png)
 
 ## 5. Results & Evidence
 
@@ -73,7 +73,13 @@ The original capture records a transition from the unprivileged user to a root s
 | User flag | Recovered | [Terminal screenshot](assets/Cap/user-flag.png) |
 | Root flag | Recovered | [Terminal screenshot](assets/Cap/root-flag.png) |
 
-**Both flag values are visible in the original screenshots.** These are historical instance-specific values; HTB rotates flags, and I do not claim independent verification of submission or a fresh run. The captures are retained observations, not a single timestamp-verified session recording.
+**Both flag values were verified in the original private screenshots; public excerpts retain only the first four characters.** These are historical instance-specific values; HTB rotates flags, and I do not claim independent verification of submission or a fresh run. The captures are retained observations, not a single timestamp-verified session recording.
+
+### Evidence interpretation
+
+The packet capture is evidence of a confidentiality failure: credentials were transmitted without encryption. The screenshots of the user and root flag files confirm two different access levels in the lab. The original capability inventory establishes the excessive privilege assigned to an interpreter; the cropped root screenshot establishes the resulting identity independently. Neither flag capture by itself proves the precise authentication mechanism or that the underlying vulnerability has been remediated.
+
+A defensive validation would check per-object authorization on capture downloads, encrypted authentication and the inventory of privileged executables. Relevant reference: [OWASP Broken Access Control](https://community.owasp.org/Broken_Access_Control).
 
 ## 6. The Defender's View (Remediation)
 

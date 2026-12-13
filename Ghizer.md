@@ -44,8 +44,12 @@ Recommended detection opportunities include connections to unexpected management
 | User flag | [Terminal capture](assets/Ghizer/user-evidence.png) | Recovered |
 | Root flag | [Terminal capture](assets/Ghizer/root-evidence.png) | Recovered |
 
-![User flag read; value masked](assets/Ghizer/user-evidence.png)
+![User flag read; value partially masked](assets/Ghizer/user-evidence.png)
 
-![Root flag read; value masked](assets/Ghizer/root-evidence.png)
+![Root flag read; value partially masked](assets/Ghizer/root-evidence.png)
 
 Based on original scan output, written notes and reviewed captures. Both user and root flag values were verified (original screenshots 4 and 6). Selected original screenshots are included; exact flag values and credentials remain private. Submission was not independently verified. The lab has not been rerun.
+
+### Evidence interpretation
+
+The user flag capture confirms access to a protected lab artifact. The root flag capture additionally shows a privileged terminal context. Together, they distinguish the initial management-plane exposure from the later local privilege-boundary failure. For defense, these observations motivate separate controls for management-interface authentication and privileged execution of scripts: fixing one does not automatically correct the other. The screenshots do not prove that either control was subsequently implemented. Relevant reference: [MITRE ATT&CK — File Metadata](https://attack.mitre.org/datacomponents/DC0059).
