@@ -2,11 +2,11 @@
 
 **Difficulty:** Medium · **Focus:** Java management interfaces and Linux privilege boundaries
 
-## Context
+## 1. Context & Objectives
 
 This authorized lab explores the consequences of exposing an unauthenticated management interface and permitting privileged execution of code from an unsafe environment.
 
-## Technical assessment
+## 2. Technical assessment
 
 ### Service identification
 
@@ -16,13 +16,17 @@ The original Nmap results identified FTP, HTTP/HTTPS, Java RMI and a JMX registr
 
 The original notes document an unauthenticated JMX management interface and use of its remote management capabilities to obtain an initial session. The key security issue was access to management operations without an appropriate authentication and network boundary.
 
+![Original JMX session evidence](assets/Ghizer/jmx-session.png)
+
 ### Privilege management
 
 The notes record a Python script that could be run with elevated privileges and an unsafe module-loading context. The exercise demonstrated how importing an untrusted local module in a privileged process can cross an operating-system privilege boundary.
 
+![Original privileged Python script and sudo policy](assets/Ghizer/privilege-review.png)
+
 A retained terminal screenshot confirms root access following the privileged script execution. This is a lab observation, not an assessment of an external Java service.
 
-## Defensive analysis
+## 3. The Defender's View (Remediation)
 
 | Finding | Recommended control |
 | --- | --- |
@@ -33,6 +37,6 @@ A retained terminal screenshot confirms root access following the privileged scr
 
 Recommended detection opportunities include connections to unexpected management ports, abnormal JVM child processes, changes to privileged scripts and unusual elevated Python invocations. These were not validated as detection rules during the original exercise.
 
-## Evidence and scope
+## 4. Results & Evidence
 
-Based on original scan output, exercise notes and a reviewed root-access screenshot. Credentials, flags and executable exploit details have been omitted. The lab has not been rerun.
+Based on original scan output, written notes and reviewed captures. Both user and root flag values were verified (original screenshots 4 and 6). Selected original screenshots are included; exact flag values and credentials remain private. Submission was not independently verified. The lab has not been rerun.

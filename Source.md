@@ -2,13 +2,19 @@
 
 **Difficulty:** Easy · **Focus:** Vulnerability management and exposed administration services
 
-## Assessment
+## 1. Context & Objectives
+
+Assess the impact of vulnerable administration software exposed on a training host.
+
+## 2. Assessment
 
 Service enumeration identified Webmin version 1.890, an administration interface. The original notes linked that version to CVE-2019-15107 and describe controlled validation with Metasploit over HTTPS.
 
+![Original Nmap scan showing MiniServ 1.890](assets/Source/service-enumeration.png)
+
 The exercise resulted in privileged access. A retained terminal screenshot shows a root session, confirming the final outcome in the authorized lab. The case demonstrates why administrative interfaces require particularly strict patching and exposure controls.
 
-## Defensive analysis
+## 3. The Defender's View (Remediation)
 
 | Finding | Recommended control |
 | --- | --- |
@@ -18,6 +24,6 @@ The exercise resulted in privileged access. A retained terminal screenshot shows
 
 Recommended verification includes a version inventory, review of network exposure and a regression check that the vulnerable behavior is absent after remediation. No remediation or post-fix test was performed in the original exercise notes.
 
-## Evidence and scope
+## 4. Results & Evidence
 
-Based on original Nmap observations, written notes and a reviewed root-access screenshot. The exploit procedure, flags and private addresses are omitted. The CVE reference is taken from the original notes; this is not a new exploit or product-version verification.
+Based on original Nmap observations, notes and reviewed screenshots. User and root flags were both visually verified in exploit.png and root.png. Selected original screenshot is included; exact flag values are omitted and platform submission is not independently checked. The CVE reference is taken from the original notes; this is not a new exploit or product-version verification.

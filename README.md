@@ -19,8 +19,19 @@ The collection focuses on evidence-based vulnerability analysis, understanding s
 | [Ghizer](Ghizer.md) | Java management interfaces, privileged code execution |
 | [Neighbour](Neighbour.md) | Web authorization, IDOR |
 | [Source](Source.md) | Vulnerability management, administration interfaces |
+| [Mr. Robot CTF](Mr_Robot_CTF.md) | WordPress, Linux privilege review, three keys recovered |
+| [JPGChat](JPGChat.md) | Python code review, command injection, import trust boundaries |
+| [Valenfind](Valenfind.md) | API security, path traversal, sensitive data exposure |
+| [The Sticker Shop](The_Sticker_Shop.md) | XSS, browser trust boundaries |
 
-The four shorter case studies (Smol, Ghizer, Neighbour and Source) were reconstructed from original training notes and reviewed outcome screenshots. They focus on findings and defensive analysis; original screenshots and challenge secrets are not reproduced.
+The four shorter case studies (Smol, Ghizer, Neighbour and Source) were reconstructed from original training notes and reviewed outcome screenshots. They focus on findings and defensive analysis; selected original screenshots are now included; challenge secrets are not reproduced.
+
+
+## Selected partial investigations
+
+| Case study | Skills demonstrated | Status |
+| --- | --- | --- |
+| [Dunkle Materie](Dunkle_Materie.md) | ProcDOT, Wireshark, endpoint/network correlation | Partial; no final flag verified |
 
 ## Reading the reports
 

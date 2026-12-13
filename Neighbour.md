@@ -2,15 +2,21 @@
 
 **Difficulty:** Easy · **Focus:** Broken access control / insecure direct object reference (IDOR)
 
-## Assessment
+## 1. Context & Objectives
+
+Assess whether an authenticated low-privilege user can access another user's protected profile.
+
+## 2. Assessment
 
 The exercise began with a web login page. Reviewing the HTTP response with Burp Suite revealed a development comment containing guest login information and a reference to an administrative account.
 
 After authenticating as a guest, the original notes describe an account identifier controlled by the client in a profile request. The application returned administrative profile content when the requested identity was changed, without enforcing the authenticated user's authorization.
 
+![Guest profile and client-controlled identity parameter](assets/Neighbour/guest-profile.png)
+
 A retained screenshot confirms that the administrative profile was displayed. The exercise demonstrates broken object-level authorization, rather than a failure to guess the administrator's password.
 
-## Findings and remediation
+## 3. The Defender's View (Remediation)
 
 | Finding | Recommended control |
 | --- | --- |
@@ -20,6 +26,6 @@ A retained screenshot confirms that the administrative profile was displayed. Th
 
 A useful regression test would verify that an authenticated low-privilege user cannot read another user's protected profile. The expected behavior is a denied response with no protected data. This is a proposed test, not one executed after a fix.
 
-## Evidence and scope
+## 4. Results & Evidence
 
-Reconstructed from the original authorized lab notes and a reviewed screenshot of the administrative profile. The challenge flag, guest password and private address are not reproduced.
+Reconstructed from the original authorized lab notes and reviewed screenshots. The administrative profile displayed a flag in the original admin.png capture, although the right edge truncates the value; full value and submission are not independently verified. Selected screenshot is included; the guest password is omitted.
