@@ -12,6 +12,10 @@ This authorized lab illustrates why a service reachable only from an internal ne
 
 The original Nmap capture shows SSH and HTTP exposed. The retained screenshots subsequently show WordPress theme access and a terminal session running as the web service account. Configuration and database investigation revealed credential material in the application's environment and content.
 
+![Original external service inventory](assets/Internal/service-enumeration.png)
+
+![Original session identifying the web service account](assets/Internal/web-service-identity.png)
+
 The complete initial-access narrative was not retained, so this report does not reconstruct unsupported authentication or execution steps.
 
 ## 3. Internal Service Discovery
@@ -27,6 +31,8 @@ The written notes and connection screenshots document attempts to reach the inte
 The retained evidence shows a successful administrative Jenkins login, after an earlier failed login. The administrator dashboard exposes the script-console capability; a later terminal screenshot confirms a session running as the Jenkins service account.
 
 ![Authenticated Jenkins administrator dashboard](assets/Internal/jenkins-admin.png)
+
+![Original terminal output identifying the Jenkins service account](assets/Internal/jenkins-identity.png)
 
 The final screenshot shows a plaintext note containing purported host-root credentials within the Jenkins environment. Those credentials were not copied into this report. The evidence does not show successful use of them or host-root execution.
 

@@ -22,6 +22,10 @@ The retained browser screenshot shows that the layout API returned the contents 
 
 The next retained screenshot shows disclosure of the Flask application's source code. That source contained an administrative API key and database configuration. The final screenshot shows a downloaded SQLite database containing application user records and the challenge flag.
 
+The database excerpt shows the SQLite schema, including password, contact and profile fields. This demonstrates the types of information exposed without reproducing individual records or the challenge flag.
+
+![Original SQLite schema excerpt; record data excluded](assets/Valenfind/database-schema.png)
+
 The exact intermediate request used to obtain the database is not fully described in the retained narrative. The report therefore distinguishes the confirmed exposure and final artifact from any inferred authorization-bypass sequence.
 
 ## 4. Results & Evidence
@@ -32,7 +36,7 @@ The exact intermediate request used to obtain the database is not fully describe
 | Application source and embedded administrative secret | Original screenshot 4 |
 | SQLite database and challenge flag | Original screenshot 5 |
 
-**The challenge flag was recovered and visually verified.** The screenshot of the database contains sensitive training data, so it is intentionally excluded from the public report. Submission to the platform was not independently checked.
+**The challenge flag was recovered and visually verified.** The full screenshot contains account records and the flag. Only the schema excerpt is included in the public report. Submission to the platform was not independently checked.
 
 ## 5. The Defender's View (Remediation)
 

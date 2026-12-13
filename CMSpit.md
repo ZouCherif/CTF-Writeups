@@ -40,6 +40,10 @@ Targeting the `skidy` account (`skidy@tryhackme.fakemail`) via the `/auth/resetp
 ![Alt Text](./assets/CMSpit/10.png)
 ![Alt Text](./assets/CMSpit/11.png)
 
+The original dashboard capture independently confirms access to the Cockpit administrative interface.
+
+![Cockpit administrative dashboard](./assets/CMSpit/8.png)
+
 Directory traversal through the established session allowed the retrieval of the initial web flag.
 ![Alt Text](./assets/CMSpit/5.png)
 ![Alt Text](./assets/CMSpit/6.png)
@@ -48,6 +52,10 @@ Directory traversal through the established session allowed the retrieval of the
 ## 4. Lateral Movement
 
 ### Database Enumeration
+
+The filesystem listing provides the local enumeration context for the subsequent review of user directories.
+
+![Original filesystem inventory](./assets/CMSpit/12.png)
 
 Further exploration of the local environment identified a user named `stux`. Enumerating the database files revealed a hidden `.dbshell` command-history file in their home directory.
 

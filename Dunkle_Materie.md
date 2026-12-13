@@ -16,6 +16,10 @@ The source CSV and PCAP were not retained in the available repository; the analy
 
 ## 3. Process & File Analysis
 
+The process list contains two instances of the look-alike executable, with observed PIDs 8644 and 7128. The process names and identifiers provide a basis for selecting the relevant graph rather than treating all similarly named processes as a single event.
+
+![Original ProcDOT process selection](assets/Dunkle-Materie/process-selection.png)
+
 The process selection includes multiple instances of a similarly named executable. A file relationship points to an executable named `exploreer.exe` under a user's temporary directory.
 
 ![Original ProcDOT graph showing a suspicious executable in a temporary directory](assets/Dunkle-Materie/temp-executable.png)
@@ -37,6 +41,10 @@ A separate Wireshark screenshot records an HTTP 403 response identifying Cisco U
 A ProcDOT graph links a bitmap in ProgramData to the Windows desktop Wallpaper registry value.
 
 ![Registry and file relationship observed in ProcDOT](assets/Dunkle-Materie/registry.png)
+
+The wider graph also shows the WallpaperStyle value and other registry relationships. This is a useful starting point for investigating the scope of configuration changes, but a graph edge alone does not establish malicious intent or successful modification.
+
+![Wider registry activity in the original ProcDOT graph](assets/Dunkle-Materie/registry-overview.png)
 
 A wallpaper change can be relevant in ransomware triage, but the screenshot alone does not establish that files were encrypted or that the bitmap was a ransom note.
 

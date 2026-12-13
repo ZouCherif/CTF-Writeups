@@ -42,8 +42,10 @@ The final screenshot shows the root flag being read.
 
 | Objective | Result |
 | --- | --- |
-| User flag | Recovered; visible in original screenshot 1 |
+| User flag | Recovered; [original screenshot 1, sensitive content masked](assets/JPGChat/user-evidence.png) |
 | Root flag | Recovered; [original screenshot 7, value masked](assets/JPGChat/root-evidence.png) |
+
+![Original user flag response; command delimiters and flag value masked](assets/JPGChat/user-evidence.png)
 
 Both flag values were visually verified in the original private captures. Exact values are omitted here, and platform submission is not independently verified.
 

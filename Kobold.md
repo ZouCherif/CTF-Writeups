@@ -31,10 +31,12 @@ The security issue demonstrated in this lab is the exposure of process-launching
 | Objective | Result |
 | --- | --- |
 | User-level execution | Verified in original screenshot 7 |
-| User flag | Verified in original screenshot 8 |
+| User flag | [Verified in original screenshot 8](assets/Kobold/user-flag.png) |
 | Root flag / root access | No retained evidence |
 
-The user flag value was visually verified. Its value, the original shell payload and intermediate command encoding are not reproduced. Platform submission was not independently checked.
+![Original user flag in the authorized retired machine](assets/Kobold/user-flag.png)
+
+The user flag value is visible in the original historical capture. The shell payload and intermediate command encoding are not reproduced. Platform submission was not independently checked.
 
 ## 5. The Defender's View (Remediation)
 

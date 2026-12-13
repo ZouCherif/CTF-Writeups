@@ -26,4 +26,13 @@ Recommended verification includes a version inventory, review of network exposur
 
 ## 4. Results & Evidence
 
-Based on original Nmap observations, notes and reviewed screenshots. User and root flags were both visually verified in exploit.png and root.png. Selected original screenshot is included; exact flag values are omitted and platform submission is not independently checked. The CVE reference is taken from the original notes; this is not a new exploit or product-version verification.
+| Objective | Original evidence | Result |
+| --- | --- | --- |
+| User flag | [Original terminal excerpt](assets/Source/user-evidence.png) | Recovered |
+| Root flag | [Original terminal excerpt](assets/Source/root-evidence.png) | Recovered |
+
+![User flag file read; value masked](assets/Source/user-evidence.png)
+
+![Root flag file read; value masked](assets/Source/root-evidence.png)
+
+Based on original Nmap observations, notes and reviewed screenshots. User and root flags were both visually verified in exploit.png and root.png. Selected original screenshots are included; exact flag values are omitted and platform submission is not independently checked. The CVE reference is taken from the original notes; this is not a new exploit or product-version verification.

@@ -42,9 +42,11 @@ A separate screenshot confirms the third key was read from the root directory.
 
 | Objective | Evidence reviewed |
 | --- | --- |
-| Key 1 | Original screenshot 4: key file contents |
+| Key 1 | [Original screenshot 4: key file, value masked](assets/Mr-Robot/key1-evidence.png) |
 | Key 2 | [Original screenshot 13: authenticated robot session, key masked](assets/Mr-Robot/key2-evidence.png) |
 | Key 3 | [Original screenshot 15: root session, key masked](assets/Mr-Robot/key3-evidence.png) |
+
+![First key file in the browser; value masked](assets/Mr-Robot/key1-evidence.png)
 
 ![Second key file read; value masked](assets/Mr-Robot/key2-evidence.png)
 
