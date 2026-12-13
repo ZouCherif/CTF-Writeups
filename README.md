@@ -16,6 +16,13 @@ The collection focuses on evidence-based vulnerability analysis, understanding s
 | [Watcher](Watcher.md) | Local file inclusion, FTP, Linux access controls |
 | [The Return of the Yeti](The_Return_of_the_Yeti.md) | Network forensics, Wireshark, wireless and RDP traffic analysis |
 
+| [Smol](Smol.md) | WordPress, Linux access controls, vulnerability chaining |
+| [Ghizer](Ghizer.md) | Java management interfaces, privileged code execution |
+| [Neighbour](Neighbour.md) | Web authorization, IDOR |
+| [Source](Source.md) | Vulnerability management, administration interfaces |
+
+The four shorter case studies (Smol, Ghizer, Neighbour and Source) were reconstructed from original training notes and reviewed outcome screenshots. They focus on findings and defensive analysis; original screenshots and challenge secrets are not reproduced.
+
 ## Reading the reports
 
 Each write-up documents an authorized exercise. The reports explain the observations and reasoning supported by available evidence. Where applicable, they include defensive recommendations. Lab-specific results should not be interpreted as findings about real organizations.
