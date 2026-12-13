@@ -15,7 +15,6 @@ The collection focuses on evidence-based vulnerability analysis, understanding s
 | [Undiscovered](Undiscovered.md) | CMS security, NFS, Linux permissions |
 | [Watcher](Watcher.md) | Local file inclusion, FTP, Linux access controls |
 | [The Return of the Yeti](The_Return_of_the_Yeti.md) | Network forensics, Wireshark, wireless and RDP traffic analysis |
-
 | [Smol](Smol.md) | WordPress, Linux access controls, vulnerability chaining |
 | [Ghizer](Ghizer.md) | Java management interfaces, privileged code execution |
 | [Neighbour](Neighbour.md) | Web authorization, IDOR |
